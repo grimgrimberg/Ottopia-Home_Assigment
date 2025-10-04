@@ -10,8 +10,9 @@ from __future__ import annotations
 
 import logging
 from collections import deque
+from enum import Enum
 from dataclasses import dataclass
-from typing import Deque, Dict, Iterator, Literal, Tuple, Union
+from typing import Deque, Dict, Iterator, Tuple, Union
 from typing import NamedTuple
 
 logger = logging.getLogger(__name__)
@@ -42,7 +43,14 @@ class BufferStats:
 
 
 EmitItem = Union[Packet, Tuple[str, int]]
-PacketPushResult = Literal["stored", "dropped_old", "dropped_duplicate"]
+
+
+class PacketPushResult(str, Enum):
+    """Enumerates the possible outcomes when pushing a packet into the buffer."""
+
+    STORED = "stored"
+    DROPPED_OLD = "dropped_old"
+    DROPPED_DUPLICATE = "dropped_duplicate"
 
 
 @dataclass(slots=True)
@@ -101,27 +109,28 @@ class PacketBuffer:
             pkt: Packet to enqueue.
 
         Returns:
-            A literal describing whether the packet was stored or dropped for
-            being old / duplicate. The method never raises on routine control
-            flow so that callers can simply inspect the return value.
+            A :class:`PacketPushResult` describing whether the packet was stored
+            or dropped for being old / duplicate. The method never raises on
+            routine control flow so that callers can simply inspect the return
+            value.
         """
 
         self._stats.received += 1
         if pkt.seq <= self._last_emitted:
             logger.debug("Dropping packet seq=%s older than last emitted", pkt.seq)
             self._stats.dropped += 1
-            return "dropped_old"
+            return PacketPushResult.DROPPED_OLD
 
         if pkt.seq in self._buffer:
             logger.debug("Dropping duplicate packet seq=%s", pkt.seq)
             self._stats.dropped += 1
-            return "dropped_duplicate"
+            return PacketPushResult.DROPPED_DUPLICATE
 
         self._buffer[pkt.seq] = pkt
         if pkt.seq > self._max_observed:
             self._max_observed = pkt.seq
         self._enforce_max_buffer()
-        return "stored"
+        return PacketPushResult.STORED
 
     def emit_ready(self) -> Iterator[EmitItem]:
         """Yield all packets and missing markers that are ready to flush.

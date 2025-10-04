@@ -214,6 +214,32 @@ def _clone_stats(stats: BufferStats) -> BufferStats:
     )
 
 
+def _make_tick_scheduler(scale: float) -> Callable[[float], None]:
+    """Return a monotonic sleep helper that minimises drift between ticks."""
+
+    if scale <= 0:
+
+        def _no_sleep(_: float) -> None:
+            return None
+
+        return _no_sleep
+
+    next_deadline = time.perf_counter()
+
+    def _sleep(interval: float) -> None:
+        nonlocal next_deadline
+        next_deadline += interval * scale
+        remaining = next_deadline - time.perf_counter()
+        if remaining > 0:
+            time.sleep(remaining)
+        else:
+            # If we are behind schedule, reset the deadline so future ticks do
+            # not accumulate additional lag.
+            next_deadline = time.perf_counter()
+
+    return _sleep
+
+
 class RealtimeRenderer:
     """ASCII dashboard for real-time feedback.
 
@@ -422,14 +448,14 @@ def run_simulation(
         # Insert the packet into the buffer and surface the outcome for
         # debugging (stored vs. dropped).
         result = buffer.push(packet)
-        if result == "stored":
+        if result is PacketPushResult.STORED:
             publish(
                 "packet_buffered",
                 seq=packet.seq,
                 payload=packet.payload,
                 message=f"Buffered seq {packet.seq}",
             )
-        elif result == "dropped_old":
+        elif result is PacketPushResult.DROPPED_OLD:
             publish("packet_drop_old", seq=packet.seq, message=f"Dropped old seq {packet.seq}")
         else:
             publish(
@@ -701,13 +727,14 @@ def main(argv: Sequence[str] | None = None) -> None:
             history=max(1, args.live_history),
             refresh_interval=max(args.live_refresh, 0.05),
         )
-        sleep_scale = max(args.live_sleep, 0.0)
-
-        if sleep_scale > 0:
-            def _sleeper(duration: float, *, scale: float = sleep_scale) -> None:
-                time.sleep(duration * scale)
-
-            tick_sleep = _sleeper
+        tick_sleep = _make_tick_scheduler(args.live_sleep)
+    else:
+        default_sleep = parser.get_default("live_sleep")
+        if args.live_sleep != default_sleep:
+            # When the user requests pacing without the dashboard, reuse the
+            # same scheduler so batch scripts can slow the simulation without
+            # drawing the live UI.
+            tick_sleep = _make_tick_scheduler(args.live_sleep)
 
     capture_events = bool(args.json_log or args.text_log)
     events: List[SimulationEvent] = []

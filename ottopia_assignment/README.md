@@ -111,6 +111,7 @@ Every command-line flag is optional; the defaults match the configuration in `Si
 - The packet buffer starts expecting sequence `1` and treats any overflow beyond `max_buffer` as missing data.
 - Missing packets are confirmed once a gap of `gap_confirm_threshold` is observed; any smaller gaps remain buffered until more evidence arrives.
 - Packet arrivals advance simulated time in fixed `0.1s` steps. Heartbeats occur every second, with a single configurable skip window that intentionally trips the watchdog at least once per run.
+- When pacing the live demo (or when `--live-sleep` is customised), the CLI uses a monotonic clock and a drift-aware scheduler so that sleep intervals remain stable even if the wall clock jumps.
 - Only `pytest` is required at runtime; no additional third-party dependencies are used.
 
 ## Evaluation criteria cheat sheet
@@ -121,3 +122,23 @@ The project is structured to align with the stated review rubric:
 - **Code quality** – Modules use descriptive names, detailed docstrings, and inline comments that narrate the reasoning behind each decision (see `_generate_autonomy_payload`, `PacketBuffer.emit_ready`, and `run_simulation`).
 - **Testing** – The `pytest` suite covers packet reordering, missing detection, buffer eviction, watchdog timeouts, and an integration run, all with deterministic seeds.
 - **Documentation** – This README provides setup, CLI usage, payload semantics, and now explicitly links features back to the evaluation criteria.
+
+## Concurrency notes
+
+- The simulation loop is single-threaded; packet insertion, watchdog checks, and emission run on the same timeline to keep behaviour deterministic.
+- The `PacketBuffer` is not synchronised—wrapping it in locks would be required before sharing across threads.
+- In a concurrent adaptation, consider rate-limiting bursts or delegating heavy work to worker threads so watchdog beats are never starved; e.g. emit at most *N* packets per tick before yielding back to the heartbeat loop.
+- The live pacing helper uses `time.perf_counter()` to minimise jitter when real-time sleeping is enabled.
+- For richer scheduling guarantees, Python's `asyncio` event loop (or, in embedded/C++ deployments, an RTOS with priority scheduling) can orchestrate packet handling, heartbeat generation, and logging with bounded latency.
+
+## Watchdog behaviour in practice
+
+- Short demo runs (`--count` near 30) typically finish before the intentional heartbeat skip lasts longer than the `timeout_s`, so the watchdog remains alive.
+- To observe a watchdog timeout, lengthen the run or tighten the timeout. Example:
+
+  ```powershell
+  python -m ottopia_assignment.src.main --count 80 --seed 2025 --json-log logs/run.json --text-log logs/run.txt
+  ```
+
+  The summary will report `Watchdog triggered: Yes`, and the structured log will include `"kind": "watchdog_dead"` around the skip window.
+- Combine `--live` with the logging flags to watch the ASCII dashboard while still capturing the run to disk.
