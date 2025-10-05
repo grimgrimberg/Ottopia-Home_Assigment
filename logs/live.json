@@ -1,0 +1,3031 @@
+{
+  "config": {
+    "count": 50,
+    "loss_rate": 0.05,
+    "dup_rate": 0.05,
+    "reorder_prob": 0.1,
+    "seed": 99,
+    "gap_confirm_threshold": 1,
+    "timeout_s": 2.0,
+    "heartbeat_skip_seconds": 3.0,
+    "max_buffer": 4096
+  },
+  "summary": {
+    "received": 48,
+    "emitted": 47,
+    "dropped": 1,
+    "missing": 3,
+    "watchdog_triggered": true,
+    "final_time": 7.0,
+    "total_packets": 48
+  },
+  "outputs": [
+    {
+      "type": "packet",
+      "seq": 1,
+      "payload": "perception: seq=1 obstacle_id=1 confidence=0.61"
+    },
+    {
+      "type": "packet",
+      "seq": 2,
+      "payload": "sensor: seq=2 lidar_points=120k ego_velocity=1.4mps"
+    },
+    {
+      "type": "missing",
+      "seq": 3
+    },
+    {
+      "type": "packet",
+      "seq": 4,
+      "payload": "planner: seq=4 target_speed=2.8mps next_wp=(4,1)"
+    },
+    {
+      "type": "packet",
+      "seq": 5,
+      "payload": "system: seq=5 battery=65% compute_load=55%"
+    },
+    {
+      "type": "packet",
+      "seq": 6,
+      "payload": "control: seq=6 steering=+0.5deg throttle=0.13"
+    },
+    {
+      "type": "packet",
+      "seq": 7,
+      "payload": "perception: seq=7 obstacle_id=7 confidence=0.77"
+    },
+    {
+      "type": "packet",
+      "seq": 8,
+      "payload": "sensor: seq=8 lidar_points=120k ego_velocity=5.6mps"
+    },
+    {
+      "type": "packet",
+      "seq": 9,
+      "payload": "localization: seq=9 lane_offset=-1.3m heading_shift=+2.0deg"
+    },
+    {
+      "type": "packet",
+      "seq": 10,
+      "payload": "planner: seq=10 target_speed=7.0mps next_wp=(0,2)"
+    },
+    {
+      "type": "packet",
+      "seq": 11,
+      "payload": "system: seq=11 battery=71% compute_load=61%"
+    },
+    {
+      "type": "packet",
+      "seq": 12,
+      "payload": "control: seq=12 steering=-1.5deg throttle=0.25"
+    },
+    {
+      "type": "packet",
+      "seq": 13,
+      "payload": "perception: seq=13 obstacle_id=13 confidence=0.93"
+    },
+    {
+      "type": "packet",
+      "seq": 14,
+      "payload": "sensor: seq=14 lidar_points=120k ego_velocity=9.8mps"
+    },
+    {
+      "type": "packet",
+      "seq": 15,
+      "payload": "localization: seq=15 lane_offset=+0.5m heading_shift=+0.0deg"
+    },
+    {
+      "type": "packet",
+      "seq": 16,
+      "payload": "planner: seq=16 target_speed=11.2mps next_wp=(1,3)"
+    },
+    {
+      "type": "packet",
+      "seq": 17,
+      "payload": "system: seq=17 battery=77% compute_load=67%"
+    },
+    {
+      "type": "packet",
+      "seq": 18,
+      "payload": "control: seq=18 steering=+1.5deg throttle=0.38"
+    },
+    {
+      "type": "packet",
+      "seq": 19,
+      "payload": "perception: seq=19 obstacle_id=2 confidence=0.59"
+    },
+    {
+      "type": "packet",
+      "seq": 20,
+      "payload": "sensor: seq=20 lidar_points=120k ego_velocity=14.0mps"
+    },
+    {
+      "type": "missing",
+      "seq": 21
+    },
+    {
+      "type": "packet",
+      "seq": 22,
+      "payload": "planner: seq=22 target_speed=15.4mps next_wp=(2,4)"
+    },
+    {
+      "type": "packet",
+      "seq": 23,
+      "payload": "system: seq=23 battery=83% compute_load=73%"
+    },
+    {
+      "type": "packet",
+      "seq": 24,
+      "payload": "control: seq=24 steering=-0.5deg throttle=0.51"
+    },
+    {
+      "type": "packet",
+      "seq": 25,
+      "payload": "perception: seq=25 obstacle_id=8 confidence=0.75"
+    },
+    {
+      "type": "packet",
+      "seq": 26,
+      "payload": "sensor: seq=26 lidar_points=120k ego_velocity=18.2mps"
+    },
+    {
+      "type": "packet",
+      "seq": 27,
+      "payload": "localization: seq=27 lane_offset=-3.9m heading_shift=+1.0deg"
+    },
+    {
+      "type": "packet",
+      "seq": 28,
+      "payload": "planner: seq=28 target_speed=19.6mps next_wp=(3,0)"
+    },
+    {
+      "type": "missing",
+      "seq": 29
+    },
+    {
+      "type": "packet",
+      "seq": 30,
+      "payload": "control: seq=30 steering=-2.5deg throttle=0.64"
+    },
+    {
+      "type": "packet",
+      "seq": 31,
+      "payload": "perception: seq=31 obstacle_id=14 confidence=0.91"
+    },
+    {
+      "type": "packet",
+      "seq": 32,
+      "payload": "sensor: seq=32 lidar_points=120k ego_velocity=22.4mps"
+    },
+    {
+      "type": "packet",
+      "seq": 33,
+      "payload": "localization: seq=33 lane_offset=-2.1m heading_shift=-1.0deg"
+    },
+    {
+      "type": "packet",
+      "seq": 34,
+      "payload": "planner: seq=34 target_speed=23.8mps next_wp=(4,1)"
+    },
+    {
+      "type": "packet",
+      "seq": 35,
+      "payload": "system: seq=35 battery=95% compute_load=55%"
+    },
+    {
+      "type": "packet",
+      "seq": 36,
+      "payload": "control: seq=36 steering=+0.5deg throttle=0.04"
+    },
+    {
+      "type": "packet",
+      "seq": 37,
+      "payload": "perception: seq=37 obstacle_id=3 confidence=0.57"
+    },
+    {
+      "type": "packet",
+      "seq": 38,
+      "payload": "sensor: seq=38 lidar_points=120k ego_velocity=2.6mps"
+    },
+    {
+      "type": "packet",
+      "seq": 39,
+      "payload": "localization: seq=39 lane_offset=-0.3m heading_shift=+2.0deg"
+    },
+    {
+      "type": "packet",
+      "seq": 40,
+      "payload": "planner: seq=40 target_speed=4.0mps next_wp=(0,2)"
+    },
+    {
+      "type": "packet",
+      "seq": 41,
+      "payload": "system: seq=41 battery=61% compute_load=61%"
+    },
+    {
+      "type": "packet",
+      "seq": 42,
+      "payload": "control: seq=42 steering=-1.5deg throttle=0.16"
+    },
+    {
+      "type": "packet",
+      "seq": 43,
+      "payload": "perception: seq=43 obstacle_id=9 confidence=0.73"
+    },
+    {
+      "type": "packet",
+      "seq": 44,
+      "payload": "sensor: seq=44 lidar_points=120k ego_velocity=6.8mps"
+    },
+    {
+      "type": "packet",
+      "seq": 45,
+      "payload": "localization: seq=45 lane_offset=+1.5m heading_shift=+0.0deg"
+    },
+    {
+      "type": "packet",
+      "seq": 46,
+      "payload": "planner: seq=46 target_speed=8.2mps next_wp=(1,3)"
+    },
+    {
+      "type": "packet",
+      "seq": 47,
+      "payload": "system: seq=47 battery=67% compute_load=67%"
+    },
+    {
+      "type": "packet",
+      "seq": 48,
+      "payload": "control: seq=48 steering=+1.5deg throttle=0.29"
+    },
+    {
+      "type": "packet",
+      "seq": 49,
+      "payload": "perception: seq=49 obstacle_id=15 confidence=0.89"
+    },
+    {
+      "type": "packet",
+      "seq": 50,
+      "payload": "sensor: seq=50 lidar_points=120k ego_velocity=11.0mps"
+    }
+  ],
+  "events": [
+    {
+      "time": 0.0,
+      "kind": "watchdog_beat",
+      "message": "Initial heartbeat",
+      "watchdog_alive": true,
+      "stats": {
+        "received": 0,
+        "emitted": 0,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 1,
+        "last_emitted": 0,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.1,
+      "kind": "packet_arrival",
+      "seq": 1,
+      "payload": "perception: seq=1 obstacle_id=1 confidence=0.61",
+      "message": "Packet 1 arrived",
+      "stats": {
+        "received": 0,
+        "emitted": 0,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 1,
+        "last_emitted": 0,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.1,
+      "kind": "packet_buffered",
+      "seq": 1,
+      "payload": "perception: seq=1 obstacle_id=1 confidence=0.61",
+      "message": "Buffered seq 1",
+      "stats": {
+        "received": 1,
+        "emitted": 0,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 1,
+        "last_emitted": 0,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.1,
+      "kind": "packet_emitted",
+      "seq": 1,
+      "payload": "perception: seq=1 obstacle_id=1 confidence=0.61",
+      "message": "Emitted seq 1",
+      "stats": {
+        "received": 1,
+        "emitted": 1,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 2,
+        "last_emitted": 1,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.2,
+      "kind": "packet_arrival",
+      "seq": 2,
+      "payload": "sensor: seq=2 lidar_points=120k ego_velocity=1.4mps",
+      "message": "Packet 2 arrived",
+      "stats": {
+        "received": 1,
+        "emitted": 1,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 2,
+        "last_emitted": 1,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.2,
+      "kind": "packet_buffered",
+      "seq": 2,
+      "payload": "sensor: seq=2 lidar_points=120k ego_velocity=1.4mps",
+      "message": "Buffered seq 2",
+      "stats": {
+        "received": 2,
+        "emitted": 1,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 2,
+        "last_emitted": 1,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.2,
+      "kind": "packet_emitted",
+      "seq": 2,
+      "payload": "sensor: seq=2 lidar_points=120k ego_velocity=1.4mps",
+      "message": "Emitted seq 2",
+      "stats": {
+        "received": 2,
+        "emitted": 2,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 3,
+        "last_emitted": 2,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.30000000000000004,
+      "kind": "packet_arrival",
+      "seq": 4,
+      "payload": "planner: seq=4 target_speed=2.8mps next_wp=(4,1)",
+      "message": "Packet 4 arrived",
+      "stats": {
+        "received": 2,
+        "emitted": 2,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 3,
+        "last_emitted": 2,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.30000000000000004,
+      "kind": "packet_buffered",
+      "seq": 4,
+      "payload": "planner: seq=4 target_speed=2.8mps next_wp=(4,1)",
+      "message": "Buffered seq 4",
+      "stats": {
+        "received": 3,
+        "emitted": 2,
+        "dropped": 0,
+        "missing": 0
+      },
+      "snapshot": {
+        "next_seq": 3,
+        "last_emitted": 2,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.30000000000000004,
+      "kind": "packet_missing",
+      "seq": 3,
+      "message": "Gap confirmed seq 3",
+      "stats": {
+        "received": 3,
+        "emitted": 2,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 4,
+        "last_emitted": 3,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.30000000000000004,
+      "kind": "packet_emitted",
+      "seq": 4,
+      "payload": "planner: seq=4 target_speed=2.8mps next_wp=(4,1)",
+      "message": "Emitted seq 4",
+      "stats": {
+        "received": 3,
+        "emitted": 3,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 5,
+        "last_emitted": 4,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.4,
+      "kind": "packet_arrival",
+      "seq": 5,
+      "payload": "system: seq=5 battery=65% compute_load=55%",
+      "message": "Packet 5 arrived",
+      "stats": {
+        "received": 3,
+        "emitted": 3,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 5,
+        "last_emitted": 4,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.4,
+      "kind": "packet_buffered",
+      "seq": 5,
+      "payload": "system: seq=5 battery=65% compute_load=55%",
+      "message": "Buffered seq 5",
+      "stats": {
+        "received": 4,
+        "emitted": 3,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 5,
+        "last_emitted": 4,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.4,
+      "kind": "packet_emitted",
+      "seq": 5,
+      "payload": "system: seq=5 battery=65% compute_load=55%",
+      "message": "Emitted seq 5",
+      "stats": {
+        "received": 4,
+        "emitted": 4,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 6,
+        "last_emitted": 5,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.5,
+      "kind": "packet_arrival",
+      "seq": 6,
+      "payload": "control: seq=6 steering=+0.5deg throttle=0.13",
+      "message": "Packet 6 arrived",
+      "stats": {
+        "received": 4,
+        "emitted": 4,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 6,
+        "last_emitted": 5,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.5,
+      "kind": "packet_buffered",
+      "seq": 6,
+      "payload": "control: seq=6 steering=+0.5deg throttle=0.13",
+      "message": "Buffered seq 6",
+      "stats": {
+        "received": 5,
+        "emitted": 4,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 6,
+        "last_emitted": 5,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.5,
+      "kind": "packet_emitted",
+      "seq": 6,
+      "payload": "control: seq=6 steering=+0.5deg throttle=0.13",
+      "message": "Emitted seq 6",
+      "stats": {
+        "received": 5,
+        "emitted": 5,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 7,
+        "last_emitted": 6,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.6,
+      "kind": "packet_arrival",
+      "seq": 7,
+      "payload": "perception: seq=7 obstacle_id=7 confidence=0.77",
+      "message": "Packet 7 arrived",
+      "stats": {
+        "received": 5,
+        "emitted": 5,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 7,
+        "last_emitted": 6,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.6,
+      "kind": "packet_buffered",
+      "seq": 7,
+      "payload": "perception: seq=7 obstacle_id=7 confidence=0.77",
+      "message": "Buffered seq 7",
+      "stats": {
+        "received": 6,
+        "emitted": 5,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 7,
+        "last_emitted": 6,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.6,
+      "kind": "packet_emitted",
+      "seq": 7,
+      "payload": "perception: seq=7 obstacle_id=7 confidence=0.77",
+      "message": "Emitted seq 7",
+      "stats": {
+        "received": 6,
+        "emitted": 6,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 8,
+        "last_emitted": 7,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.7,
+      "kind": "packet_arrival",
+      "seq": 8,
+      "payload": "sensor: seq=8 lidar_points=120k ego_velocity=5.6mps",
+      "message": "Packet 8 arrived",
+      "stats": {
+        "received": 6,
+        "emitted": 6,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 8,
+        "last_emitted": 7,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.7,
+      "kind": "packet_buffered",
+      "seq": 8,
+      "payload": "sensor: seq=8 lidar_points=120k ego_velocity=5.6mps",
+      "message": "Buffered seq 8",
+      "stats": {
+        "received": 7,
+        "emitted": 6,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 8,
+        "last_emitted": 7,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.7,
+      "kind": "packet_emitted",
+      "seq": 8,
+      "payload": "sensor: seq=8 lidar_points=120k ego_velocity=5.6mps",
+      "message": "Emitted seq 8",
+      "stats": {
+        "received": 7,
+        "emitted": 7,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 9,
+        "last_emitted": 8,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.7999999999999999,
+      "kind": "packet_arrival",
+      "seq": 9,
+      "payload": "localization: seq=9 lane_offset=-1.3m heading_shift=+2.0deg",
+      "message": "Packet 9 arrived",
+      "stats": {
+        "received": 7,
+        "emitted": 7,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 9,
+        "last_emitted": 8,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.7999999999999999,
+      "kind": "packet_buffered",
+      "seq": 9,
+      "payload": "localization: seq=9 lane_offset=-1.3m heading_shift=+2.0deg",
+      "message": "Buffered seq 9",
+      "stats": {
+        "received": 8,
+        "emitted": 7,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 9,
+        "last_emitted": 8,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.7999999999999999,
+      "kind": "packet_emitted",
+      "seq": 9,
+      "payload": "localization: seq=9 lane_offset=-1.3m heading_shift=+2.0deg",
+      "message": "Emitted seq 9",
+      "stats": {
+        "received": 8,
+        "emitted": 8,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 10,
+        "last_emitted": 9,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.8999999999999999,
+      "kind": "packet_arrival",
+      "seq": 10,
+      "payload": "planner: seq=10 target_speed=7.0mps next_wp=(0,2)",
+      "message": "Packet 10 arrived",
+      "stats": {
+        "received": 8,
+        "emitted": 8,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 10,
+        "last_emitted": 9,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.8999999999999999,
+      "kind": "packet_buffered",
+      "seq": 10,
+      "payload": "planner: seq=10 target_speed=7.0mps next_wp=(0,2)",
+      "message": "Buffered seq 10",
+      "stats": {
+        "received": 9,
+        "emitted": 8,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 10,
+        "last_emitted": 9,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.8999999999999999,
+      "kind": "packet_emitted",
+      "seq": 10,
+      "payload": "planner: seq=10 target_speed=7.0mps next_wp=(0,2)",
+      "message": "Emitted seq 10",
+      "stats": {
+        "received": 9,
+        "emitted": 9,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 11,
+        "last_emitted": 10,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.9999999999999999,
+      "kind": "packet_arrival",
+      "seq": 11,
+      "payload": "system: seq=11 battery=71% compute_load=61%",
+      "message": "Packet 11 arrived",
+      "stats": {
+        "received": 9,
+        "emitted": 9,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 11,
+        "last_emitted": 10,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 0.9999999999999999,
+      "kind": "packet_buffered",
+      "seq": 11,
+      "payload": "system: seq=11 battery=71% compute_load=61%",
+      "message": "Buffered seq 11",
+      "stats": {
+        "received": 10,
+        "emitted": 9,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 11,
+        "last_emitted": 10,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 0.9999999999999999,
+      "kind": "packet_emitted",
+      "seq": 11,
+      "payload": "system: seq=11 battery=71% compute_load=61%",
+      "message": "Emitted seq 11",
+      "stats": {
+        "received": 10,
+        "emitted": 10,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 12,
+        "last_emitted": 11,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.0999999999999999,
+      "kind": "packet_arrival",
+      "seq": 12,
+      "payload": "control: seq=12 steering=-1.5deg throttle=0.25",
+      "message": "Packet 12 arrived",
+      "stats": {
+        "received": 10,
+        "emitted": 10,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 12,
+        "last_emitted": 11,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.0,
+      "kind": "watchdog_beat",
+      "message": "Heartbeat",
+      "watchdog_alive": true,
+      "stats": {
+        "received": 10,
+        "emitted": 10,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 12,
+        "last_emitted": 11,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.0999999999999999,
+      "kind": "packet_buffered",
+      "seq": 12,
+      "payload": "control: seq=12 steering=-1.5deg throttle=0.25",
+      "message": "Buffered seq 12",
+      "stats": {
+        "received": 11,
+        "emitted": 10,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 12,
+        "last_emitted": 11,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.0999999999999999,
+      "kind": "packet_emitted",
+      "seq": 12,
+      "payload": "control: seq=12 steering=-1.5deg throttle=0.25",
+      "message": "Emitted seq 12",
+      "stats": {
+        "received": 11,
+        "emitted": 11,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 13,
+        "last_emitted": 12,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.2,
+      "kind": "packet_arrival",
+      "seq": 13,
+      "payload": "perception: seq=13 obstacle_id=13 confidence=0.93",
+      "message": "Packet 13 arrived",
+      "stats": {
+        "received": 11,
+        "emitted": 11,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 13,
+        "last_emitted": 12,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.2,
+      "kind": "packet_buffered",
+      "seq": 13,
+      "payload": "perception: seq=13 obstacle_id=13 confidence=0.93",
+      "message": "Buffered seq 13",
+      "stats": {
+        "received": 12,
+        "emitted": 11,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 13,
+        "last_emitted": 12,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.2,
+      "kind": "packet_emitted",
+      "seq": 13,
+      "payload": "perception: seq=13 obstacle_id=13 confidence=0.93",
+      "message": "Emitted seq 13",
+      "stats": {
+        "received": 12,
+        "emitted": 12,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 14,
+        "last_emitted": 13,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.3,
+      "kind": "packet_arrival",
+      "seq": 14,
+      "payload": "sensor: seq=14 lidar_points=120k ego_velocity=9.8mps",
+      "message": "Packet 14 arrived",
+      "stats": {
+        "received": 12,
+        "emitted": 12,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 14,
+        "last_emitted": 13,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.3,
+      "kind": "packet_buffered",
+      "seq": 14,
+      "payload": "sensor: seq=14 lidar_points=120k ego_velocity=9.8mps",
+      "message": "Buffered seq 14",
+      "stats": {
+        "received": 13,
+        "emitted": 12,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 14,
+        "last_emitted": 13,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.3,
+      "kind": "packet_emitted",
+      "seq": 14,
+      "payload": "sensor: seq=14 lidar_points=120k ego_velocity=9.8mps",
+      "message": "Emitted seq 14",
+      "stats": {
+        "received": 13,
+        "emitted": 13,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 15,
+        "last_emitted": 14,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.4000000000000001,
+      "kind": "packet_arrival",
+      "seq": 15,
+      "payload": "localization: seq=15 lane_offset=+0.5m heading_shift=+0.0deg",
+      "message": "Packet 15 arrived",
+      "stats": {
+        "received": 13,
+        "emitted": 13,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 15,
+        "last_emitted": 14,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.4000000000000001,
+      "kind": "packet_buffered",
+      "seq": 15,
+      "payload": "localization: seq=15 lane_offset=+0.5m heading_shift=+0.0deg",
+      "message": "Buffered seq 15",
+      "stats": {
+        "received": 14,
+        "emitted": 13,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 15,
+        "last_emitted": 14,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.4000000000000001,
+      "kind": "packet_emitted",
+      "seq": 15,
+      "payload": "localization: seq=15 lane_offset=+0.5m heading_shift=+0.0deg",
+      "message": "Emitted seq 15",
+      "stats": {
+        "received": 14,
+        "emitted": 14,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 16,
+        "last_emitted": 15,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.5000000000000002,
+      "kind": "packet_arrival",
+      "seq": 16,
+      "payload": "planner: seq=16 target_speed=11.2mps next_wp=(1,3)",
+      "message": "Packet 16 arrived",
+      "stats": {
+        "received": 14,
+        "emitted": 14,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 16,
+        "last_emitted": 15,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.5000000000000002,
+      "kind": "packet_buffered",
+      "seq": 16,
+      "payload": "planner: seq=16 target_speed=11.2mps next_wp=(1,3)",
+      "message": "Buffered seq 16",
+      "stats": {
+        "received": 15,
+        "emitted": 14,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 16,
+        "last_emitted": 15,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.5000000000000002,
+      "kind": "packet_emitted",
+      "seq": 16,
+      "payload": "planner: seq=16 target_speed=11.2mps next_wp=(1,3)",
+      "message": "Emitted seq 16",
+      "stats": {
+        "received": 15,
+        "emitted": 15,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 17,
+        "last_emitted": 16,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.6000000000000003,
+      "kind": "packet_arrival",
+      "seq": 17,
+      "payload": "system: seq=17 battery=77% compute_load=67%",
+      "message": "Packet 17 arrived",
+      "stats": {
+        "received": 15,
+        "emitted": 15,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 17,
+        "last_emitted": 16,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.6000000000000003,
+      "kind": "packet_buffered",
+      "seq": 17,
+      "payload": "system: seq=17 battery=77% compute_load=67%",
+      "message": "Buffered seq 17",
+      "stats": {
+        "received": 16,
+        "emitted": 15,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 17,
+        "last_emitted": 16,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.6000000000000003,
+      "kind": "packet_emitted",
+      "seq": 17,
+      "payload": "system: seq=17 battery=77% compute_load=67%",
+      "message": "Emitted seq 17",
+      "stats": {
+        "received": 16,
+        "emitted": 16,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 18,
+        "last_emitted": 17,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.7000000000000004,
+      "kind": "packet_arrival",
+      "seq": 18,
+      "payload": "control: seq=18 steering=+1.5deg throttle=0.38",
+      "message": "Packet 18 arrived",
+      "stats": {
+        "received": 16,
+        "emitted": 16,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 18,
+        "last_emitted": 17,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.7000000000000004,
+      "kind": "packet_buffered",
+      "seq": 18,
+      "payload": "control: seq=18 steering=+1.5deg throttle=0.38",
+      "message": "Buffered seq 18",
+      "stats": {
+        "received": 17,
+        "emitted": 16,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 18,
+        "last_emitted": 17,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.7000000000000004,
+      "kind": "packet_emitted",
+      "seq": 18,
+      "payload": "control: seq=18 steering=+1.5deg throttle=0.38",
+      "message": "Emitted seq 18",
+      "stats": {
+        "received": 17,
+        "emitted": 17,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 19,
+        "last_emitted": 18,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.8000000000000005,
+      "kind": "packet_arrival",
+      "seq": 19,
+      "payload": "perception: seq=19 obstacle_id=2 confidence=0.59",
+      "message": "Packet 19 arrived",
+      "stats": {
+        "received": 17,
+        "emitted": 17,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 19,
+        "last_emitted": 18,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.8000000000000005,
+      "kind": "packet_buffered",
+      "seq": 19,
+      "payload": "perception: seq=19 obstacle_id=2 confidence=0.59",
+      "message": "Buffered seq 19",
+      "stats": {
+        "received": 18,
+        "emitted": 17,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 19,
+        "last_emitted": 18,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.8000000000000005,
+      "kind": "packet_emitted",
+      "seq": 19,
+      "payload": "perception: seq=19 obstacle_id=2 confidence=0.59",
+      "message": "Emitted seq 19",
+      "stats": {
+        "received": 18,
+        "emitted": 18,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 20,
+        "last_emitted": 19,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.9000000000000006,
+      "kind": "packet_arrival",
+      "seq": 20,
+      "payload": "sensor: seq=20 lidar_points=120k ego_velocity=14.0mps",
+      "message": "Packet 20 arrived",
+      "stats": {
+        "received": 18,
+        "emitted": 18,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 20,
+        "last_emitted": 19,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 1.9000000000000006,
+      "kind": "packet_buffered",
+      "seq": 20,
+      "payload": "sensor: seq=20 lidar_points=120k ego_velocity=14.0mps",
+      "message": "Buffered seq 20",
+      "stats": {
+        "received": 19,
+        "emitted": 18,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 20,
+        "last_emitted": 19,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 1.9000000000000006,
+      "kind": "packet_emitted",
+      "seq": 20,
+      "payload": "sensor: seq=20 lidar_points=120k ego_velocity=14.0mps",
+      "message": "Emitted seq 20",
+      "stats": {
+        "received": 19,
+        "emitted": 19,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 21,
+        "last_emitted": 20,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.0000000000000004,
+      "kind": "packet_arrival",
+      "seq": 22,
+      "payload": "planner: seq=22 target_speed=15.4mps next_wp=(2,4)",
+      "message": "Packet 22 arrived",
+      "stats": {
+        "received": 19,
+        "emitted": 19,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 21,
+        "last_emitted": 20,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.0,
+      "kind": "watchdog_beat",
+      "message": "Heartbeat",
+      "watchdog_alive": true,
+      "stats": {
+        "received": 19,
+        "emitted": 19,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 21,
+        "last_emitted": 20,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.0000000000000004,
+      "kind": "packet_buffered",
+      "seq": 22,
+      "payload": "planner: seq=22 target_speed=15.4mps next_wp=(2,4)",
+      "message": "Buffered seq 22",
+      "stats": {
+        "received": 20,
+        "emitted": 19,
+        "dropped": 0,
+        "missing": 1
+      },
+      "snapshot": {
+        "next_seq": 21,
+        "last_emitted": 20,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.0000000000000004,
+      "kind": "packet_missing",
+      "seq": 21,
+      "message": "Gap confirmed seq 21",
+      "stats": {
+        "received": 20,
+        "emitted": 19,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 22,
+        "last_emitted": 21,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.0000000000000004,
+      "kind": "packet_emitted",
+      "seq": 22,
+      "payload": "planner: seq=22 target_speed=15.4mps next_wp=(2,4)",
+      "message": "Emitted seq 22",
+      "stats": {
+        "received": 20,
+        "emitted": 20,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 23,
+        "last_emitted": 22,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.1000000000000005,
+      "kind": "packet_arrival",
+      "seq": 23,
+      "payload": "system: seq=23 battery=83% compute_load=73%",
+      "message": "Packet 23 arrived",
+      "stats": {
+        "received": 20,
+        "emitted": 20,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 23,
+        "last_emitted": 22,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.1000000000000005,
+      "kind": "packet_buffered",
+      "seq": 23,
+      "payload": "system: seq=23 battery=83% compute_load=73%",
+      "message": "Buffered seq 23",
+      "stats": {
+        "received": 21,
+        "emitted": 20,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 23,
+        "last_emitted": 22,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.1000000000000005,
+      "kind": "packet_emitted",
+      "seq": 23,
+      "payload": "system: seq=23 battery=83% compute_load=73%",
+      "message": "Emitted seq 23",
+      "stats": {
+        "received": 21,
+        "emitted": 21,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 24,
+        "last_emitted": 23,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.2000000000000006,
+      "kind": "packet_arrival",
+      "seq": 24,
+      "payload": "control: seq=24 steering=-0.5deg throttle=0.51",
+      "message": "Packet 24 arrived",
+      "stats": {
+        "received": 21,
+        "emitted": 21,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 24,
+        "last_emitted": 23,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.2000000000000006,
+      "kind": "packet_buffered",
+      "seq": 24,
+      "payload": "control: seq=24 steering=-0.5deg throttle=0.51",
+      "message": "Buffered seq 24",
+      "stats": {
+        "received": 22,
+        "emitted": 21,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 24,
+        "last_emitted": 23,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.2000000000000006,
+      "kind": "packet_emitted",
+      "seq": 24,
+      "payload": "control: seq=24 steering=-0.5deg throttle=0.51",
+      "message": "Emitted seq 24",
+      "stats": {
+        "received": 22,
+        "emitted": 22,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 25,
+        "last_emitted": 24,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.3000000000000007,
+      "kind": "packet_arrival",
+      "seq": 25,
+      "payload": "perception: seq=25 obstacle_id=8 confidence=0.75",
+      "message": "Packet 25 arrived",
+      "stats": {
+        "received": 22,
+        "emitted": 22,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 25,
+        "last_emitted": 24,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.3000000000000007,
+      "kind": "packet_buffered",
+      "seq": 25,
+      "payload": "perception: seq=25 obstacle_id=8 confidence=0.75",
+      "message": "Buffered seq 25",
+      "stats": {
+        "received": 23,
+        "emitted": 22,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 25,
+        "last_emitted": 24,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.3000000000000007,
+      "kind": "packet_emitted",
+      "seq": 25,
+      "payload": "perception: seq=25 obstacle_id=8 confidence=0.75",
+      "message": "Emitted seq 25",
+      "stats": {
+        "received": 23,
+        "emitted": 23,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 26,
+        "last_emitted": 25,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.400000000000001,
+      "kind": "packet_arrival",
+      "seq": 26,
+      "payload": "sensor: seq=26 lidar_points=120k ego_velocity=18.2mps",
+      "message": "Packet 26 arrived",
+      "stats": {
+        "received": 23,
+        "emitted": 23,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 26,
+        "last_emitted": 25,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.400000000000001,
+      "kind": "packet_buffered",
+      "seq": 26,
+      "payload": "sensor: seq=26 lidar_points=120k ego_velocity=18.2mps",
+      "message": "Buffered seq 26",
+      "stats": {
+        "received": 24,
+        "emitted": 23,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 26,
+        "last_emitted": 25,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.400000000000001,
+      "kind": "packet_emitted",
+      "seq": 26,
+      "payload": "sensor: seq=26 lidar_points=120k ego_velocity=18.2mps",
+      "message": "Emitted seq 26",
+      "stats": {
+        "received": 24,
+        "emitted": 24,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 27,
+        "last_emitted": 26,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.500000000000001,
+      "kind": "packet_arrival",
+      "seq": 27,
+      "payload": "localization: seq=27 lane_offset=-3.9m heading_shift=+1.0deg",
+      "message": "Packet 27 arrived",
+      "stats": {
+        "received": 24,
+        "emitted": 24,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 27,
+        "last_emitted": 26,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.500000000000001,
+      "kind": "packet_buffered",
+      "seq": 27,
+      "payload": "localization: seq=27 lane_offset=-3.9m heading_shift=+1.0deg",
+      "message": "Buffered seq 27",
+      "stats": {
+        "received": 25,
+        "emitted": 24,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 27,
+        "last_emitted": 26,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.500000000000001,
+      "kind": "packet_emitted",
+      "seq": 27,
+      "payload": "localization: seq=27 lane_offset=-3.9m heading_shift=+1.0deg",
+      "message": "Emitted seq 27",
+      "stats": {
+        "received": 25,
+        "emitted": 25,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 28,
+        "last_emitted": 27,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.600000000000001,
+      "kind": "packet_arrival",
+      "seq": 28,
+      "payload": "planner: seq=28 target_speed=19.6mps next_wp=(3,0)",
+      "message": "Packet 28 arrived",
+      "stats": {
+        "received": 25,
+        "emitted": 25,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 28,
+        "last_emitted": 27,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.600000000000001,
+      "kind": "packet_buffered",
+      "seq": 28,
+      "payload": "planner: seq=28 target_speed=19.6mps next_wp=(3,0)",
+      "message": "Buffered seq 28",
+      "stats": {
+        "received": 26,
+        "emitted": 25,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 28,
+        "last_emitted": 27,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.600000000000001,
+      "kind": "packet_emitted",
+      "seq": 28,
+      "payload": "planner: seq=28 target_speed=19.6mps next_wp=(3,0)",
+      "message": "Emitted seq 28",
+      "stats": {
+        "received": 26,
+        "emitted": 26,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 29,
+        "last_emitted": 28,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.700000000000001,
+      "kind": "packet_arrival",
+      "seq": 30,
+      "payload": "control: seq=30 steering=-2.5deg throttle=0.64",
+      "message": "Packet 30 arrived",
+      "stats": {
+        "received": 26,
+        "emitted": 26,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 29,
+        "last_emitted": 28,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.700000000000001,
+      "kind": "packet_buffered",
+      "seq": 30,
+      "payload": "control: seq=30 steering=-2.5deg throttle=0.64",
+      "message": "Buffered seq 30",
+      "stats": {
+        "received": 27,
+        "emitted": 26,
+        "dropped": 0,
+        "missing": 2
+      },
+      "snapshot": {
+        "next_seq": 29,
+        "last_emitted": 28,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.700000000000001,
+      "kind": "packet_missing",
+      "seq": 29,
+      "message": "Gap confirmed seq 29",
+      "stats": {
+        "received": 27,
+        "emitted": 26,
+        "dropped": 0,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 30,
+        "last_emitted": 29,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.700000000000001,
+      "kind": "packet_emitted",
+      "seq": 30,
+      "payload": "control: seq=30 steering=-2.5deg throttle=0.64",
+      "message": "Emitted seq 30",
+      "stats": {
+        "received": 27,
+        "emitted": 27,
+        "dropped": 0,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 31,
+        "last_emitted": 30,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.800000000000001,
+      "kind": "packet_arrival",
+      "seq": 29,
+      "payload": "system: seq=29 battery=89% compute_load=79%",
+      "message": "Packet 29 arrived",
+      "stats": {
+        "received": 27,
+        "emitted": 27,
+        "dropped": 0,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 31,
+        "last_emitted": 30,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.800000000000001,
+      "kind": "packet_drop_old",
+      "seq": 29,
+      "message": "Dropped old seq 29",
+      "stats": {
+        "received": 28,
+        "emitted": 27,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 31,
+        "last_emitted": 30,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.9000000000000012,
+      "kind": "packet_arrival",
+      "seq": 31,
+      "payload": "perception: seq=31 obstacle_id=14 confidence=0.91",
+      "message": "Packet 31 arrived",
+      "stats": {
+        "received": 28,
+        "emitted": 27,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 31,
+        "last_emitted": 30,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 2.9000000000000012,
+      "kind": "packet_buffered",
+      "seq": 31,
+      "payload": "perception: seq=31 obstacle_id=14 confidence=0.91",
+      "message": "Buffered seq 31",
+      "stats": {
+        "received": 29,
+        "emitted": 27,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 31,
+        "last_emitted": 30,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 2.9000000000000012,
+      "kind": "packet_emitted",
+      "seq": 31,
+      "payload": "perception: seq=31 obstacle_id=14 confidence=0.91",
+      "message": "Emitted seq 31",
+      "stats": {
+        "received": 29,
+        "emitted": 28,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 32,
+        "last_emitted": 31,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.0000000000000013,
+      "kind": "packet_arrival",
+      "seq": 32,
+      "payload": "sensor: seq=32 lidar_points=120k ego_velocity=22.4mps",
+      "message": "Packet 32 arrived",
+      "stats": {
+        "received": 29,
+        "emitted": 28,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 32,
+        "last_emitted": 31,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.0,
+      "kind": "heartbeat_skipped",
+      "message": "Heartbeat skipped",
+      "stats": {
+        "received": 29,
+        "emitted": 28,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 32,
+        "last_emitted": 31,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.0000000000000013,
+      "kind": "packet_buffered",
+      "seq": 32,
+      "payload": "sensor: seq=32 lidar_points=120k ego_velocity=22.4mps",
+      "message": "Buffered seq 32",
+      "stats": {
+        "received": 30,
+        "emitted": 28,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 32,
+        "last_emitted": 31,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.0000000000000013,
+      "kind": "packet_emitted",
+      "seq": 32,
+      "payload": "sensor: seq=32 lidar_points=120k ego_velocity=22.4mps",
+      "message": "Emitted seq 32",
+      "stats": {
+        "received": 30,
+        "emitted": 29,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 33,
+        "last_emitted": 32,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.1000000000000014,
+      "kind": "packet_arrival",
+      "seq": 33,
+      "payload": "localization: seq=33 lane_offset=-2.1m heading_shift=-1.0deg",
+      "message": "Packet 33 arrived",
+      "stats": {
+        "received": 30,
+        "emitted": 29,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 33,
+        "last_emitted": 32,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.1000000000000014,
+      "kind": "packet_buffered",
+      "seq": 33,
+      "payload": "localization: seq=33 lane_offset=-2.1m heading_shift=-1.0deg",
+      "message": "Buffered seq 33",
+      "stats": {
+        "received": 31,
+        "emitted": 29,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 33,
+        "last_emitted": 32,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.1000000000000014,
+      "kind": "packet_emitted",
+      "seq": 33,
+      "payload": "localization: seq=33 lane_offset=-2.1m heading_shift=-1.0deg",
+      "message": "Emitted seq 33",
+      "stats": {
+        "received": 31,
+        "emitted": 30,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 34,
+        "last_emitted": 33,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.2000000000000015,
+      "kind": "packet_arrival",
+      "seq": 34,
+      "payload": "planner: seq=34 target_speed=23.8mps next_wp=(4,1)",
+      "message": "Packet 34 arrived",
+      "stats": {
+        "received": 31,
+        "emitted": 30,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 34,
+        "last_emitted": 33,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.2000000000000015,
+      "kind": "packet_buffered",
+      "seq": 34,
+      "payload": "planner: seq=34 target_speed=23.8mps next_wp=(4,1)",
+      "message": "Buffered seq 34",
+      "stats": {
+        "received": 32,
+        "emitted": 30,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 34,
+        "last_emitted": 33,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.2000000000000015,
+      "kind": "packet_emitted",
+      "seq": 34,
+      "payload": "planner: seq=34 target_speed=23.8mps next_wp=(4,1)",
+      "message": "Emitted seq 34",
+      "stats": {
+        "received": 32,
+        "emitted": 31,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 35,
+        "last_emitted": 34,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.3000000000000016,
+      "kind": "packet_arrival",
+      "seq": 35,
+      "payload": "system: seq=35 battery=95% compute_load=55%",
+      "message": "Packet 35 arrived",
+      "stats": {
+        "received": 32,
+        "emitted": 31,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 35,
+        "last_emitted": 34,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.3000000000000016,
+      "kind": "packet_buffered",
+      "seq": 35,
+      "payload": "system: seq=35 battery=95% compute_load=55%",
+      "message": "Buffered seq 35",
+      "stats": {
+        "received": 33,
+        "emitted": 31,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 35,
+        "last_emitted": 34,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.3000000000000016,
+      "kind": "packet_emitted",
+      "seq": 35,
+      "payload": "system: seq=35 battery=95% compute_load=55%",
+      "message": "Emitted seq 35",
+      "stats": {
+        "received": 33,
+        "emitted": 32,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 36,
+        "last_emitted": 35,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.4000000000000017,
+      "kind": "packet_arrival",
+      "seq": 36,
+      "payload": "control: seq=36 steering=+0.5deg throttle=0.04",
+      "message": "Packet 36 arrived",
+      "stats": {
+        "received": 33,
+        "emitted": 32,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 36,
+        "last_emitted": 35,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.4000000000000017,
+      "kind": "packet_buffered",
+      "seq": 36,
+      "payload": "control: seq=36 steering=+0.5deg throttle=0.04",
+      "message": "Buffered seq 36",
+      "stats": {
+        "received": 34,
+        "emitted": 32,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 36,
+        "last_emitted": 35,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.4000000000000017,
+      "kind": "packet_emitted",
+      "seq": 36,
+      "payload": "control: seq=36 steering=+0.5deg throttle=0.04",
+      "message": "Emitted seq 36",
+      "stats": {
+        "received": 34,
+        "emitted": 33,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 37,
+        "last_emitted": 36,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.5000000000000018,
+      "kind": "packet_arrival",
+      "seq": 37,
+      "payload": "perception: seq=37 obstacle_id=3 confidence=0.57",
+      "message": "Packet 37 arrived",
+      "stats": {
+        "received": 34,
+        "emitted": 33,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 37,
+        "last_emitted": 36,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.5000000000000018,
+      "kind": "packet_buffered",
+      "seq": 37,
+      "payload": "perception: seq=37 obstacle_id=3 confidence=0.57",
+      "message": "Buffered seq 37",
+      "stats": {
+        "received": 35,
+        "emitted": 33,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 37,
+        "last_emitted": 36,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.5000000000000018,
+      "kind": "packet_emitted",
+      "seq": 37,
+      "payload": "perception: seq=37 obstacle_id=3 confidence=0.57",
+      "message": "Emitted seq 37",
+      "stats": {
+        "received": 35,
+        "emitted": 34,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 38,
+        "last_emitted": 37,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.600000000000002,
+      "kind": "packet_arrival",
+      "seq": 38,
+      "payload": "sensor: seq=38 lidar_points=120k ego_velocity=2.6mps",
+      "message": "Packet 38 arrived",
+      "stats": {
+        "received": 35,
+        "emitted": 34,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 38,
+        "last_emitted": 37,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.600000000000002,
+      "kind": "packet_buffered",
+      "seq": 38,
+      "payload": "sensor: seq=38 lidar_points=120k ego_velocity=2.6mps",
+      "message": "Buffered seq 38",
+      "stats": {
+        "received": 36,
+        "emitted": 34,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 38,
+        "last_emitted": 37,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.600000000000002,
+      "kind": "packet_emitted",
+      "seq": 38,
+      "payload": "sensor: seq=38 lidar_points=120k ego_velocity=2.6mps",
+      "message": "Emitted seq 38",
+      "stats": {
+        "received": 36,
+        "emitted": 35,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 39,
+        "last_emitted": 38,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.700000000000002,
+      "kind": "packet_arrival",
+      "seq": 39,
+      "payload": "localization: seq=39 lane_offset=-0.3m heading_shift=+2.0deg",
+      "message": "Packet 39 arrived",
+      "stats": {
+        "received": 36,
+        "emitted": 35,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 39,
+        "last_emitted": 38,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.700000000000002,
+      "kind": "packet_buffered",
+      "seq": 39,
+      "payload": "localization: seq=39 lane_offset=-0.3m heading_shift=+2.0deg",
+      "message": "Buffered seq 39",
+      "stats": {
+        "received": 37,
+        "emitted": 35,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 39,
+        "last_emitted": 38,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.700000000000002,
+      "kind": "packet_emitted",
+      "seq": 39,
+      "payload": "localization: seq=39 lane_offset=-0.3m heading_shift=+2.0deg",
+      "message": "Emitted seq 39",
+      "stats": {
+        "received": 37,
+        "emitted": 36,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 40,
+        "last_emitted": 39,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.800000000000002,
+      "kind": "packet_arrival",
+      "seq": 40,
+      "payload": "planner: seq=40 target_speed=4.0mps next_wp=(0,2)",
+      "message": "Packet 40 arrived",
+      "stats": {
+        "received": 37,
+        "emitted": 36,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 40,
+        "last_emitted": 39,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.800000000000002,
+      "kind": "packet_buffered",
+      "seq": 40,
+      "payload": "planner: seq=40 target_speed=4.0mps next_wp=(0,2)",
+      "message": "Buffered seq 40",
+      "stats": {
+        "received": 38,
+        "emitted": 36,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 40,
+        "last_emitted": 39,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.800000000000002,
+      "kind": "packet_emitted",
+      "seq": 40,
+      "payload": "planner: seq=40 target_speed=4.0mps next_wp=(0,2)",
+      "message": "Emitted seq 40",
+      "stats": {
+        "received": 38,
+        "emitted": 37,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 41,
+        "last_emitted": 40,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.900000000000002,
+      "kind": "packet_arrival",
+      "seq": 41,
+      "payload": "system: seq=41 battery=61% compute_load=61%",
+      "message": "Packet 41 arrived",
+      "stats": {
+        "received": 38,
+        "emitted": 37,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 41,
+        "last_emitted": 40,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 3.900000000000002,
+      "kind": "packet_buffered",
+      "seq": 41,
+      "payload": "system: seq=41 battery=61% compute_load=61%",
+      "message": "Buffered seq 41",
+      "stats": {
+        "received": 39,
+        "emitted": 37,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 41,
+        "last_emitted": 40,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 3.900000000000002,
+      "kind": "packet_emitted",
+      "seq": 41,
+      "payload": "system: seq=41 battery=61% compute_load=61%",
+      "message": "Emitted seq 41",
+      "stats": {
+        "received": 39,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 4.000000000000002,
+      "kind": "packet_arrival",
+      "seq": 42,
+      "payload": "control: seq=42 steering=-1.5deg throttle=0.16",
+      "message": "Packet 42 arrived",
+      "stats": {
+        "received": 39,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 4.0,
+      "kind": "heartbeat_skipped",
+      "message": "Heartbeat skipped",
+      "stats": {
+        "received": 39,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 4.000000000000002,
+      "kind": "watchdog_dead",
+      "message": "Watchdog timeout",
+      "watchdog_alive": false,
+      "stats": {
+        "received": 39,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 0
+      }
+    },
+    {
+      "time": 4.000000000000002,
+      "kind": "packet_buffered",
+      "seq": 42,
+      "payload": "control: seq=42 steering=-1.5deg throttle=0.16",
+      "message": "Buffered seq 42",
+      "stats": {
+        "received": 40,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 4.100000000000001,
+      "kind": "packet_arrival",
+      "seq": 43,
+      "payload": "perception: seq=43 obstacle_id=9 confidence=0.73",
+      "message": "Packet 43 arrived",
+      "stats": {
+        "received": 40,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 4.100000000000001,
+      "kind": "packet_buffered",
+      "seq": 43,
+      "payload": "perception: seq=43 obstacle_id=9 confidence=0.73",
+      "message": "Buffered seq 43",
+      "stats": {
+        "received": 41,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 2
+      }
+    },
+    {
+      "time": 4.200000000000001,
+      "kind": "packet_arrival",
+      "seq": 44,
+      "payload": "sensor: seq=44 lidar_points=120k ego_velocity=6.8mps",
+      "message": "Packet 44 arrived",
+      "stats": {
+        "received": 41,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 2
+      }
+    },
+    {
+      "time": 4.200000000000001,
+      "kind": "packet_buffered",
+      "seq": 44,
+      "payload": "sensor: seq=44 lidar_points=120k ego_velocity=6.8mps",
+      "message": "Buffered seq 44",
+      "stats": {
+        "received": 42,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 3
+      }
+    },
+    {
+      "time": 4.300000000000001,
+      "kind": "packet_arrival",
+      "seq": 45,
+      "payload": "localization: seq=45 lane_offset=+1.5m heading_shift=+0.0deg",
+      "message": "Packet 45 arrived",
+      "stats": {
+        "received": 42,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 3
+      }
+    },
+    {
+      "time": 4.300000000000001,
+      "kind": "packet_buffered",
+      "seq": 45,
+      "payload": "localization: seq=45 lane_offset=+1.5m heading_shift=+0.0deg",
+      "message": "Buffered seq 45",
+      "stats": {
+        "received": 43,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 4
+      }
+    },
+    {
+      "time": 4.4,
+      "kind": "packet_arrival",
+      "seq": 47,
+      "payload": "system: seq=47 battery=67% compute_load=67%",
+      "message": "Packet 47 arrived",
+      "stats": {
+        "received": 43,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 4
+      }
+    },
+    {
+      "time": 4.4,
+      "kind": "packet_buffered",
+      "seq": 47,
+      "payload": "system: seq=47 battery=67% compute_load=67%",
+      "message": "Buffered seq 47",
+      "stats": {
+        "received": 44,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 5
+      }
+    },
+    {
+      "time": 4.5,
+      "kind": "packet_arrival",
+      "seq": 48,
+      "payload": "control: seq=48 steering=+1.5deg throttle=0.29",
+      "message": "Packet 48 arrived",
+      "stats": {
+        "received": 44,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 5
+      }
+    },
+    {
+      "time": 4.5,
+      "kind": "packet_buffered",
+      "seq": 48,
+      "payload": "control: seq=48 steering=+1.5deg throttle=0.29",
+      "message": "Buffered seq 48",
+      "stats": {
+        "received": 45,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 6
+      }
+    },
+    {
+      "time": 4.6,
+      "kind": "packet_arrival",
+      "seq": 46,
+      "payload": "planner: seq=46 target_speed=8.2mps next_wp=(1,3)",
+      "message": "Packet 46 arrived",
+      "stats": {
+        "received": 45,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 6
+      }
+    },
+    {
+      "time": 4.6,
+      "kind": "packet_buffered",
+      "seq": 46,
+      "payload": "planner: seq=46 target_speed=8.2mps next_wp=(1,3)",
+      "message": "Buffered seq 46",
+      "stats": {
+        "received": 46,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 7
+      }
+    },
+    {
+      "time": 4.699999999999999,
+      "kind": "packet_arrival",
+      "seq": 49,
+      "payload": "perception: seq=49 obstacle_id=15 confidence=0.89",
+      "message": "Packet 49 arrived",
+      "stats": {
+        "received": 46,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 7
+      }
+    },
+    {
+      "time": 4.699999999999999,
+      "kind": "packet_buffered",
+      "seq": 49,
+      "payload": "perception: seq=49 obstacle_id=15 confidence=0.89",
+      "message": "Buffered seq 49",
+      "stats": {
+        "received": 47,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 8
+      }
+    },
+    {
+      "time": 4.799999999999999,
+      "kind": "packet_arrival",
+      "seq": 50,
+      "payload": "sensor: seq=50 lidar_points=120k ego_velocity=11.0mps",
+      "message": "Packet 50 arrived",
+      "stats": {
+        "received": 47,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 8
+      }
+    },
+    {
+      "time": 4.799999999999999,
+      "kind": "packet_buffered",
+      "seq": 50,
+      "payload": "sensor: seq=50 lidar_points=120k ego_velocity=11.0mps",
+      "message": "Buffered seq 50",
+      "stats": {
+        "received": 48,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 9
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "watchdog_beat",
+      "message": "Final heartbeat",
+      "watchdog_alive": true,
+      "stats": {
+        "received": 48,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 9
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "watchdog_alive",
+      "message": "Watchdog recovered",
+      "watchdog_alive": true,
+      "stats": {
+        "received": 48,
+        "emitted": 38,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 42,
+        "last_emitted": 41,
+        "buffered": 9
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 42,
+      "payload": "control: seq=42 steering=-1.5deg throttle=0.16",
+      "message": "Emitted seq 42",
+      "stats": {
+        "received": 48,
+        "emitted": 39,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 43,
+        "last_emitted": 42,
+        "buffered": 8
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 43,
+      "payload": "perception: seq=43 obstacle_id=9 confidence=0.73",
+      "message": "Emitted seq 43",
+      "stats": {
+        "received": 48,
+        "emitted": 40,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 44,
+        "last_emitted": 43,
+        "buffered": 7
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 44,
+      "payload": "sensor: seq=44 lidar_points=120k ego_velocity=6.8mps",
+      "message": "Emitted seq 44",
+      "stats": {
+        "received": 48,
+        "emitted": 41,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 45,
+        "last_emitted": 44,
+        "buffered": 6
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 45,
+      "payload": "localization: seq=45 lane_offset=+1.5m heading_shift=+0.0deg",
+      "message": "Emitted seq 45",
+      "stats": {
+        "received": 48,
+        "emitted": 42,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 46,
+        "last_emitted": 45,
+        "buffered": 5
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 46,
+      "payload": "planner: seq=46 target_speed=8.2mps next_wp=(1,3)",
+      "message": "Emitted seq 46",
+      "stats": {
+        "received": 48,
+        "emitted": 43,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 47,
+        "last_emitted": 46,
+        "buffered": 4
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 47,
+      "payload": "system: seq=47 battery=67% compute_load=67%",
+      "message": "Emitted seq 47",
+      "stats": {
+        "received": 48,
+        "emitted": 44,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 48,
+        "last_emitted": 47,
+        "buffered": 3
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 48,
+      "payload": "control: seq=48 steering=+1.5deg throttle=0.29",
+      "message": "Emitted seq 48",
+      "stats": {
+        "received": 48,
+        "emitted": 45,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 49,
+        "last_emitted": 48,
+        "buffered": 2
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 49,
+      "payload": "perception: seq=49 obstacle_id=15 confidence=0.89",
+      "message": "Emitted seq 49",
+      "stats": {
+        "received": 48,
+        "emitted": 46,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 50,
+        "last_emitted": 49,
+        "buffered": 1
+      }
+    },
+    {
+      "time": 7.0,
+      "kind": "packet_emitted",
+      "seq": 50,
+      "payload": "sensor: seq=50 lidar_points=120k ego_velocity=11.0mps",
+      "message": "Emitted seq 50",
+      "stats": {
+        "received": 48,
+        "emitted": 47,
+        "dropped": 1,
+        "missing": 3
+      },
+      "snapshot": {
+        "next_seq": 51,
+        "last_emitted": 50,
+        "buffered": 0
+      }
+    }
+  ]
+}

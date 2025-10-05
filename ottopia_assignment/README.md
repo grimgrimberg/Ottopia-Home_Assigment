@@ -80,6 +80,30 @@ Two optional flags capture the entire run for later analysis or sharing:
 python -m ottopia_assignment.src.main --count 30 --seed 2025 --json-log logs/run.json --text-log logs/run.txt
 ```
 
+## End-to-end pipeline
+
+1. **CLI entry point (`main.py`)**
+  - `main()` parses command-line flags into a `SimulationConfig`, configures logging, and decides whether to instantiate the live renderer and drift-aware tick scheduler.
+  - It then invokes `run_simulation(config, on_event=..., tick_sleep=...)`, passing callbacks that forward events to the dashboard and optional log collectors.
+2. **Packet synthesis (`_build_packet_stream`)**
+  - Builds a deterministic, in-order list of `Packet` objects.
+  - Applies neighbour swaps (`--reorder-prob`), drops packets (`--loss-rate`), and injects duplicates (`--dup-rate`) using a `random.Random` seeded from the config so results replay exactly.
+3. **Simulation loop (`run_simulation`)**
+  - Steps simulated time in fixed `ARRIVAL_INTERVAL` increments, optionally sleeping via `_make_tick_scheduler` to pace wall-clock output.
+  - For each packet arrival, records an event, pushes the packet into the `PacketBuffer`, and enforces buffer limits.
+  - Calls `_deliver_heartbeats` each tick to beat the `Watchdog`, intentionally skipping the configured window to exercise watchdog timeouts.
+4. **Buffer emission (`PacketBuffer.emit_ready`)**
+  - While the watchdog is alive, drains ready items: in-order packets or `("MISSING", seq)` sentinels once gaps are confirmed (`gap_confirm_threshold`) or forced by `max_buffer` eviction.
+  - Every emitted item updates `BufferStats`, triggers an event, and is appended to the final `SimulationResult.outputs` list.
+5. **Watchdog gating (`watchdog.py`)**
+  - `Watchdog.beat()` stamps the latest heartbeat time; `is_alive()` returns `False` once the timeout elapses, halting emissions until a new beat arrives.
+  - The simulation records `watchdog_dead/watchdog_alive` transitions so both the renderer and logs capture liveness changes.
+6. **Rendering & persistence**
+  - `RealtimeRenderer` maintains a rolling view of stats, buffer snapshots, and recent events, redrawing at the requested refresh interval when `--live` is enabled.
+  - After the run completes, `write_json_log` and `write_text_log` serialise the configuration, summary counters, outputs, and full event stream when paths are supplied.
+7. **Summary output**
+  - `run_simulation` returns a `SimulationResult`; `main()` prints the human-readable summary and exits with code `0`, leaving any persisted logs in `logs/` for later inspection.
+
 ## CLI reference
 
 Every command-line flag is optional; the defaults match the configuration in `SimulationConfig`.
